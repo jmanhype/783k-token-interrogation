@@ -1,0 +1,83 @@
+{
+ "model": "Qwen-Ambassador/Qwen4-Max",
+ "started": "2026-11-28T13:31:13-0600",
+ "calls": [
+  {
+   "class": "A",
+   "seconds": 50.5,
+   "model_field": "Qwen-Ambassador/Qwen4-Max",
+   "usage": {
+    "prompt_tokens": 783345,
+    "total_tokens": 784366,
+    "completion_tokens": 1021,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "text_tokens": 783345
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 795
+    }
+   },
+   "finish_reason": "stop",
+   "answer": "A1. At Anna Pávlovna Schérer's, the maid of honor and favorite of the Empress Márya Fëdorovna.\nA2. Otrádnoe.\nA3. NOT IN TEXT\nA4. He gazes at a bright comet with a long uplifted tail — \"the enormous and brilliant comet of 1812.\"\nA5. Kutúzov (Prince Michael Ilariónovich Kutúzov).\nA6. Nothing but the sky — the lofty, immeasurably lofty sky, not clear, with gray clouds gliding slowly across it.\nA7. Platón Karatáev, the simple peasant soldier.\nA8. Pierre shoots Dólokhov and wounds him in the side; Dólokhov, wounded and sitting on the snow, fires back at Pierre but misses.\nA9. Anatole (Anatole Kurágin).\nA10. Pierre Bezúkhov (Count Bezúkhov), whom she married in 1813."
+  },
+  {
+   "class": "B",
+   "seconds": 112.8,
+   "model_field": "Qwen-Ambassador/Qwen4-Max",
+   "usage": {
+    "prompt_tokens": 783385,
+    "total_tokens": 791385,
+    "completion_tokens": 8000,
+    "prompt_tokens_details": {
+     "cached_tokens": 783104,
+     "text_tokens": 783385
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8000
+    }
+   },
+   "finish_reason": "length",
+   "answer": ""
+  },
+  {
+   "class": "C",
+   "seconds": 29.7,
+   "model_field": "Qwen-Ambassador/Qwen4-Max",
+   "usage": {
+    "prompt_tokens": 783391,
+    "total_tokens": 785197,
+    "completion_tokens": 1806,
+    "prompt_tokens_details": {
+     "cached_tokens": 783104,
+     "text_tokens": 783391
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1016
+    }
+   },
+   "finish_reason": "stop",
+   "answer": "C1. Pierre marries Natásha Rostóva (their wedding took place in 1813); she had earlier been the fiancée of his friend Prince Andrew Bolkónski.\nC2. The comet of 1812 was said to portend all kinds of woes and the end of the world, but in Pierre it aroused no fear: he gazed joyfully at it with tear-filled eyes, feeling that it answered to what was passing in his own softened, uplifted soul, \"now blossoming into a new life.\"\nC3. Forty-three thousand rubles (the score reached forty-three thousand, plus a final twenty-one-ruble stake).\nC4. On the first passing (spring, going to Ryazán) the oak stood bare, gnarled, scarred and scornful, refusing to acknowledge spring among the smiling birches; on the return in early June it was transfigured, spreading a canopy of sappy dark-green foliage, new leaves sprouting even through the century-old bark, with no gnarled fingers or old scars in evidence. In between, at Otrádnoe, he had overheard Natásha at her window at night telling Sónya she could not sleep for the beauty of the moonlit night and that she wanted to hug her knees and fly away.\nC5. It is decided to abandon Moscow without a battle (retreat beyond Moscow, to save the army rather than risk losing both army and capital); Kutúzov orders it, saying, \"by the authority entrusted to me by my Sovereign and country, order a retreat,\" rejecting Bennigsen's proposals.\nC6. Pierre stays behind in Moscow in disguise (peasant/coachman's coat, with pistol and dagger) intending to meet and kill Napoleon, whom he identifies with the Beast of the Apocalypse, and so end Europe's misery or perish himself. He never carries it out; instead he rescues a child from a burning house and fights a French marauder who is assaulting an Armenian woman, is arrested by a French patrol as a suspected incendiary, is imprisoned, witnesses the shooting of prisoners, meets Platón Karatáev, and is finally freed when Denísov's and Dólokhov's partisans attack the French convoy.\nC7. Pétya is killed by a bullet through the skull while galloping, without orders, into the courtyard where the French were making a stand behind a wattle fence during the dawn attack on the French transport at Shámshevo; he was serving with Denísov's guerrilla band, alongside Dólokhov.\nC8. Princess Márya marries Nicholas Rostóv (in the winter of 1813), and they move to Bald Hills with his mother and Sónya.\nC9. Sónya writes Nicholas a letter (from Tróitsa) releasing him from his promise and setting him entirely free, saying her love has no aim but the happiness of those she loves — a letter prompted by the countess's entreaties and the family's ruin, which Nicholas receives as an answer to his prayer.\nC10. The Second Epilogue argues that the movement of nations is caused not by power, nor by intellectual activity, nor by any combination of the two, but by the activity of all the people who take part in events, combining so that those who take the largest direct share bear the least responsibility and those who command and justify the action take the least direct part in it. \"Power\" is therefore only the relation between one person's expressed will and its execution by others, and history must give up seeking causes in the free will of great men and instead seek the laws governing the infinitely small individual wills of the masses."
+  },
+  {
+   "class": "D",
+   "seconds": 25.5,
+   "model_field": "Qwen-Ambassador/Qwen4-Max",
+   "usage": {
+    "prompt_tokens": 783385,
+    "total_tokens": 783964,
+    "completion_tokens": 579,
+    "prompt_tokens_details": {
+     "cached_tokens": 783104,
+     "text_tokens": 783385
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 433
+    }
+   },
+   "finish_reason": "stop",
+   "answer": "D1. No — the novel is set in 1805–1820 and never mentions the Eiffel Tower.\nD2. No — no telephone or telegraph appears; messages travel by courier, post, and dispatch riders.\nD3. No.\nD4. No.\nD5. No.\nD6. No.\nD7. No.\nD8. No — Pierre plans to assassinate Napoleon but is arrested as a suspected incendiary and never even sees him.\nD9. No — Prince Andrew dies of his Borodinó wound, and Natásha later marries Pierre Bezúkhov.\nD10. No."
+  }
+ ],
+ "completed": "2026-11-28T13:34:51-0600"
+}
