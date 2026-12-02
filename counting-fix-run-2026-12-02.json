@@ -1,0 +1,198 @@
+{
+ "model": "Qwen-Ambassador/Qwen4-Max",
+ "started": "2026-12-02T12:22:19-0600",
+ "preregistration": "COUNTING-FIX-PREREGISTRATION.md (frozen 2026-11-29)",
+ "probe": {
+  "seconds": 3.6,
+  "usage": {
+   "prompt_tokens": 38,
+   "total_tokens": 55,
+   "completion_tokens": 17,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "text_tokens": 38
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 12
+   }
+  },
+  "answer": "408"
+ },
+ "method_a": {
+  "seconds": 72.1,
+  "usage": {
+   "prompt_tokens": 783401,
+   "total_tokens": 787037,
+   "completion_tokens": 3636,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "text_tokens": 783401
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 3556
+   }
+  },
+  "finish_reason": "stop",
+  "answer": "B1. 15\nB2. 2\nB3. 300\nB4. 980\nB5. 70\nB6. 790\nB7. 35\nB8. 120\nB9. 4\nB10. 1812 - 13"
+ },
+ "method_b": {
+  "segment_offsets": [
+   0,
+   401084,
+   802056,
+   1203095,
+   1604167,
+   2005192,
+   2406178,
+   2807197,
+   3208218
+  ],
+  "calls": [
+   {
+    "segment": 1,
+    "seconds": 18.7,
+    "usage": {
+     "prompt_tokens": 100415,
+     "total_tokens": 102415,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 99840,
+      "text_tokens": 100415
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 2,
+    "seconds": 20.0,
+    "usage": {
+     "prompt_tokens": 99755,
+     "total_tokens": 101755,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 99755
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 3,
+    "seconds": 20.7,
+    "usage": {
+     "prompt_tokens": 99608,
+     "total_tokens": 101608,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 99608
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 4,
+    "seconds": 21.1,
+    "usage": {
+     "prompt_tokens": 100721,
+     "total_tokens": 102721,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 100721
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 5,
+    "seconds": 20.6,
+    "usage": {
+     "prompt_tokens": 98025,
+     "total_tokens": 100025,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 98025
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 6,
+    "seconds": 20.9,
+    "usage": {
+     "prompt_tokens": 96843,
+     "total_tokens": 98843,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 96843
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 7,
+    "seconds": 20.2,
+    "usage": {
+     "prompt_tokens": 97324,
+     "total_tokens": 99324,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 97324
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   },
+   {
+    "segment": 8,
+    "seconds": 20.8,
+    "usage": {
+     "prompt_tokens": 93691,
+     "total_tokens": 95691,
+     "completion_tokens": 2000,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 93691
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2000
+     }
+    },
+    "finish_reason": "length",
+    "answer": ""
+   }
+  ]
+ },
+ "completed": "2026-12-02T12:26:18-0600"
+}

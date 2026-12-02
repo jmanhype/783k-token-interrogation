@@ -51,6 +51,15 @@ Everything needed is in this repo:
 
 Disagree with a grade? The data is all here. That is the point of publishing the keys with the outputs.
 
+## Follow-up: The Counting Fix (2026-12-02)
+
+The counting zero above had a specific shape: the call spent its entire 8,000-token output budget on silent reasoning and emitted nothing. A pre-registered follow-up (`COUNTING-FIX-PREREGISTRATION.md`, frozen 2026-11-29, keys re-verified by recomputation) tried two fixes, 9 calls total, no retries:
+
+- **Method A — format discipline: 4/10.** The identical whole-book call with one change — answers only, no working. The silence was cured (3,556 reasoning tokens, then ten clean answer lines) and every structural answer was right: 15 books, 2 epilogues, 4 Rostóv children, 1812–13. But all six occurrence counts were wrong — Kutúzov 300 (true: 529), Natásha 980 (1,213), Borodinó 70 (108), Moscow 790 (720), Austerlitz 35 (51), Hélène 120 (165). Off by 10–43%: magnitude guesses, not counts.
+- **Method B — segmentation: 0/10.** The book in 8 segments, one call each at a 2,000-token cap. All eight calls spent 2,000 of 2,000 tokens on silent reasoning and emitted nothing. The burn is not a whole-book phenomenon — these questions trigger ~3,500 tokens of reasoning before any answer, which fits an 8,000 budget and never a 2,000 one.
+
+**Finding:** Qwen4-Max can be made to *answer* whole-book counting questions, but it cannot *count* across a book. Exact enumeration is where the single-pass feat ends. Full grading in `COUNTING-FIX-RESULTS.md`; raw record in `counting-fix-run-2026-12-02.json`; runner in `run_counting_fix.py`.
+
 ## Caveats
 
 One run, one model, one day. The ambassador route is gated, so the calls themselves are not open to everyone — which is why the raw outputs are published in full: the grading does not require the route. The counting zero is a statement about what this model did with its output budget on exact-count questions at this context size in this configuration, not a claim about all models everywhere.
